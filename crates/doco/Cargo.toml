@@ -22,7 +22,7 @@ testcontainers = "0.28.0"
 tokio = { version = "1.40.0", features = ["macros", "rt-multi-thread"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
-typed-builder = "0.23.0"
+typed-builder = "0.24.0"
 
 [dev-dependencies]
 axum = "0.8.0"
